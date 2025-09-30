@@ -253,6 +253,3 @@ python rag_api.py
 
 ---
 
-## License
-
-MIT

@@ -1,0 +1,903 @@
+## University of Tehran (UT) Programs
+### Diploma Programs:
+  - Accounting
+  - Aerospace Engineering - Aerodynamics
+  - Aerospace Engineering - Aerospace Structure
+  - Aerospace Engineering - Propulsion
+  - Aerospace Engineering - Space Engineering
+  - Aerospace Engineering -Flight Dynamics and Control
+  - Aerospace Engineering- Aerodynamics
+  - Agricultural  mechanization  Engineering
+  - Agricultural Biotechnology
+  - Agricultural Development
+  - Agricultural Economics- Marketing of Agricultural Products
+  - Agricultural Economics- Production Economics and Agricultural Firm Management
+  - Agro Technology Minor Crop Ecology
+  - Agro Technology Minor Weed Science
+  - Agrotechnology-Crop Ecology
+  - Agrotechnology-Crop Physiology
+  - Analytical Chemistry
+  - Ancient Iranian Languages and Culture
+  - Animal Biology  Biosystematics
+  - Animal Biology-Cell and Developmental Biology
+  - Animal Nutrition
+  - Animal Physiology Ph.D. Program Syllabuses
+  - Animal Science-Animal Breeding and Genetics
+  - Animal Science-Animal Physiology
+  - Animal Science-Ruminant Nutrition
+  - Anthropology
+  - Applied Chemistry
+  - Applied Mathematics
+  - Applied Mechanics
+  - Arabic Language and Literature
+  - Arabic translation studies
+  - Archaeology- Historical period
+  - Archaeology- Prehistoric Period
+  - Archaeology-Islamic Period
+  - Architectural Technology
+  - Architecture
+  - Art Research
+  - Assessment and Measurment
+  - Bacteriology
+  - Biochemistry
+  - Bioinformatics
+  - Biology- Plant Systematics
+  - Biomechanics
+  - Biomedical Engineering-Bioelectric
+  - Biomedical Engineering-Biomaterials
+  - Biophysics
+  - Biotechnology
+  - British Studies
+  - Business Administration - Business Policy Making
+  - Business Administration - Marketing
+  - Business Administration - Organizational Behavior  and Human Resource Management
+  - Business Administration - Policy Making
+  - Business Adminsation - Organizational behavior and Human Resource
+  - Business Management - Marketing Management
+  - Business Management- Commercial Policy Management
+  - Cell and Molecular Biology
+  - Cellular and Molecular Biology
+  - Chemical Engineering
+  - Chemical Engineering-Biotechnology
+  - Civil Engineering - Transportation
+  - Civil Engineering - Water Resources Engineering and Management
+  - Civil Structural
+  - Climatology
+  - Communication (field and wave)
+  - Communication - System
+  - Communication Studies
+  - Comparative Anatomy and Embryology
+  - Comparative Histology
+  - Comparative Religions and Mysticism
+  - Comparative and Analytical History of Islamic Art
+  - Computer Engineering - Software
+  - Computer Engineering Artificial Intelligence and Robotics
+  - Computer Engineering-Computer Architecture
+  - Computer Engineering-Computer Networks
+  - Computer Science
+  - Conservation- Conservation and Restoration of Historic Buildings
+  - Construction Engineering and Management
+  - Contemporary Philosophy
+  - Control System
+  - Corrective Exercise and Sport Injuries
+  - Criminal and Criminology Law
+  - Cultural Sociology
+  - Curriculum Planning
+  - Demography
+  - Desert Management and Control
+  - Dynamics, Control and Vibrations
+  - Economic Sciences - Public Sector Economics
+  - Economics
+  - Education Management
+  - Educational Administration
+  - Educational Psychology
+  - Electrical Power Engineering
+  - Electrical and Electronic Engineering
+  - Energy Systems Engineering  Energy Technologies
+  - Energy Systems Engineering - Energy Modeling
+  - Energy Systems Engineering-Energy and Environment
+  - Engineering Environmental
+  - English Language & Literature
+  - English Language Teaching
+  - English Language and Literature
+  - Entrepreneurship
+  - Environment - Planning
+  - Environment- Planning
+  - Environmental Engineering  Water and Wastewater
+  - Environmental Engineering- Air Pollution
+  - Environmental Engineering- Solid Waste
+  - Environmental Engineering- Water Resources
+  - Environmental Engineering- Water and Wastewater
+  - Environmental Science
+  - Epidemiology
+  - Exercise Physiology
+  - Finance- Financial Engineering
+  - Financial Engineering
+  - Fisheries Science and Engineering-Aquaculture
+  - Fisheries Science and Engineering-Aquatic Ecology
+  - Fisheries Science and Engineering-Aquatic Products Processing
+  - Food Hygiene
+  - Food Science and Engineering - Food Biotechnology
+  - Food Science and Engineering - Food Engineering
+  - Food Science and Engineering - Food Technology
+  - Food Science and Technology - Food Chemistry
+  - Forest biological sciences
+  - Forest engineering and utilization
+  - Forest management
+  - French Language & Literature
+  - French Literature
+  - French Studies
+  - Genetics and Plant Breeding
+  - Geodesy Engineering
+  - Geography and Rural Planning
+  - Geography and Urban Planning
+  - Geomorphology
+  - Geophysics-Seismology
+  - Geoscience, Economic geology
+  - Geoscience, Engineering Geology
+  - Geoscience, Sedimentology and Sedimentary petrology
+  - Geotechnical Engineering
+  - German Language Teaching
+  - Governmental Management- Public Policy Decision Making
+  - Greek and Medieval Philosophy
+  - Health Psychology
+  - Higher Education ( Management)
+  - Higher Education (Economics and financial management)
+  - History of Islam
+  - History of Islamic Iran
+  - History of Pre-Islamic Iran
+  - Horticultural Science-Physiology, Production and Post-Harvest of horticultural plants
+  - Horticultural Science-breeding and Biotechnology of horticultural plants
+  - Horticulture-Breeding and Biotechnology
+  - Horticulture-Physiology
+  - Hydraulics and Hydraulic Structures
+  - ISKS-Information and Knowledge Retieval
+  - ISKS-Information and Knowledge management
+  - Immunology
+  - Indian Studies
+  - Industrial Design
+  - Industrial Engineering
+  - Industrial Management - Industrial strategy
+  - Industrial Management - Operational Research
+  - Industrial Management - Production and operations
+  - Industrial Management- Production and Operation
+  - Information Technology
+  - Information Technology Engineering - Ecommerce
+  - Information Technology Engineering -Management of Information Systems
+  - Inorganic chemistry
+  - International Oil and Gas Contracts Management
+  - International Relations
+  - Iranian Studies
+  - Islamic Philosophy and Theology
+  - Landscape Architecture
+  - Law of International Trand and Investment
+  - Linguistics
+  - Energy Conversion
+  - Manufacturing and Production
+  - Materials and Metallurgical Engineering
+  - Mathematics-Algebra
+  - Mechanical Engineering - Manufacturing and Production
+  - Mechanical Engineering of Biosystems -Design of Agricultural Machinery
+  - Mechanical Engineering of Biosystems-Postharvest Technology
+  - Mechanics of Bio systems Engineering - Design of Agriculture Machinery
+  - Mechanics of Bio systems Engineering-Post Harvesting Technology
+  - Mechanics of Bio systems Engineering-Renewable Energy
+  - Media Management
+  - Meteorology
+  - Microbial biotechnology
+  - Microbiology
+  - Mineral Exploitation
+  - Mineral Exploration
+  - Mining Engineering Mineral Processing
+  - Monetary Economics
+  - Motor behavior
+  - Mycology
+  - Nano Electronics Engineering
+  - Nano Technology - Nano Materials
+  - Nanobiotechnology
+  - Nanoscience and nanotechnology- Nanochemistry
+  - North American Studies
+  - Oil and Gas Law
+  - Organic Chemistriy
+  - Parasitology
+  - Persian Language and Literature
+  - Petroleum Engineering
+  - Petroleum Engineering (Exploration)
+  - Pharmacology
+  - Philosophy of Education
+  - Phliosophy of Religion
+  - Photogrammetry Engineering
+  - Physical Chemistry
+  - Physics- Elementary Particles and Field theory
+  - Physics-Condensed Matter Physics
+  - Physics-Gravitation and Cosmology
+  - Physics-Nuclear physics
+  - Physics-Optics and Laser
+  - Physics-Plasma Physics
+  - Physiology
+  - Plant Genetics and Breeding
+  - Plant Physiology
+  - Plant pathology
+  - Political Geography, Geopolitics
+  - Polymer Chemistry
+  - Polymer Engineering
+  - Poultry Nutrition
+  - Private Law
+  - Professorship of Islamic teachings- Qur'an and Islamic texts
+  - Project and Construction Management
+  - Psychology
+  - Psychology and Education of Exceptional Children
+  - Public Administration - Decision Making and Public Policy Making
+  - Public Administration - Development and Comparative Management
+  - Public Administration - Human Resource Management
+  - Public Administration - Organizational Behavior
+  - Public Administration - Decision Making and Public Policy Making
+  - Public International Law
+  - Pure Mathematics-Geometry (Topology)
+  - Quranic Sciences& Hadiih
+  - Ranglenad Science and Engineering
+  - Regional Studies
+  - Remote Sensing Engineering
+  - Remote Sensing and Geographic Information System
+  - Reproductive Technology in Veterinary Medicine
+  - Road and Transportation Engineering
+  - Russian Language Teaching
+  - Russian Studies
+  - Science and Technology Policy Making
+  - Shafei Fegh
+  - Shia Kalam
+  - Social Knowledge of Muslims
+  - Socila Welfare
+  - Sociology of Economy and Development
+  - Sociology of Iran Social Problems
+  - Sociology of Social Development- Rural
+  - Soil Fertility and Biotechnology Management: Soil Biology and Biotechnology
+  - Soil Resources Management: Soil Resources and Land Evaluation
+  - Sport injuries and corrective exercises
+  - Sport management
+  - Sports Injuries and Corrective Exercises
+  - Sports Management
+  - Sports Psychology
+  - Statistics
+  - Sustainable Agricultural Extension and Education - Sustainable Agricultural Education and Environment
+  - Teaching English as a Foreign Language (TEFL)
+  - Technology Management
+  - Technology Management - Innovation Management
+  - The Esentials of Islamic Law
+  - The History and Civilization of Islamic Nations
+  - Theatre
+  - Toxicology
+  - Urban Planning
+  - Veterinary Medicine
+  - Virology
+  - Visual Arts
+  - Water Resources Engineering and Management
+  - Water Science and Engineering-Agrometeorology
+  - Water Science and Engineering-Irrigation and Drainage
+  - Water Science and Engineering-Water Structures
+  - Water science and Engineering- Irrigation and Drainage
+  - Water science and Engineering- Water Resources
+  - Watershed Science and Engineering- Watershed Management
+  - Wood Industry and Cellulosic Products Engineering-Cellulosic Industries
+  - criminal law and criminology
+  - political Science -Iran Issues
+  - political Science -Political Sociology
+  - political sciences - political theories
+  - the history of science in Islamic era
+
+### Bachelor  of Arts Programs:
+  - (Urban Planning)Urban and Regional Planning
+  - Accounting
+  - Adminastration and Planning of Higher Education
+  - Adult Education
+  - Advanced Information Systems
+  - Aerospace Engineering - Aerodynamics
+  - Aerospace Engineering - Aerospace Structure
+  - Aerospace Engineering - Propulsion
+  - Aerospace Engineering - Space Engineering
+  - Aerospace Engineering -Flight Dynamics and Control
+  - Agricultural  mechanization  Engineering-Energy
+  - Agricultural Biotechnology
+  - Agricultural Economics-  Agricultural policy and development
+  - Agricultural Economics- Marketing of Agricultural Products
+  - Agricultural Entomology
+  - Agricultural Management
+  - Agro Technology Minor Crop Ecology
+  - Agro Technology Minor Crop Physiology
+  - Agro Technology Minor Seed Science and Technology
+  - Agro Technology Minor Weed Science
+  - Agrotechnology-Crop Ecology
+  - Agrotechnology-Crop Physiology
+  - Algorithms and Computation
+  - Analytical chemistry
+  - Ancient Iranian Languages
+  - Animail Biology - Biosystematics
+  - Animail Biology - Physiology
+  - Animal Biology Curriculum
+  - Animal Science-Animal Breeding and Genetics
+  - Animal Science-Animal Physiology
+  - Animal Science-Honey Bee
+  - Animal Science-Ruminant Nutrition
+  - Animal Sciences: Animal Nutrition
+  - Animal Sciences: Animal and Poultry Breeding and Genetics
+  - Animal Sciences: Poultry Nutrition
+  - Animation
+  - Anthropology
+  - Apllied Math
+  - Applied Chemistry
+  - Applied Mathematics
+  - Applied Mechanics
+  - Arabic Language and Literature
+  - Archaeology Islamic Civilization and Culture of Iran and Adjacent Areas
+  - Archaeology of Iran in the Historical Period
+  - Archaeology of Iran in the Prehistory
+  - Architectural Technology - Bionic Architecture
+  - Architectural Technology - Digital Architecture
+  - Architecture
+  - Architecture and Energy
+  - Archival Studies and Palaeography
+  - Art Research
+  - Astronomy in Islamic era
+  - Auditing
+  - Biochemistry
+  - Biological Anthropology
+  - Biomechanics
+  - Biomedical Engineering-Bioelectric
+  - Biomedical Engineering-Biomaterials
+  - Biomedical Engineering-Biomechanics
+  - Biomedical Engineering-Tissue Engineering
+  - Biophysics
+  - Biotechnology
+  - British Studies
+  - Business Administration - Business Policy Making/ Business Management (Administration) - Strategy Management
+  - Business Administration - Insurance
+  - Business Administration - Marketing
+  - Business Administration- Strategic Management
+  - Business Creation
+  - Business Management - Marketing
+  - Cell and Molecular Biology
+  - Central Asia and the Caucasus Studies
+  - Chemical Engineering (Environment)
+  - Chemical Engineering - Separation Processes
+  - Chemical Engineering-Biotechnology
+  - Chemical Engineering-Pharmaceutical Engineering
+  - Chemical engineering - separation design
+  - Chemical-Biomedical Engineering
+  - Cinema
+  - Civil Engineering - Environment
+  - Civil Engineering - Transportation
+  - Civil Engineering - Water Resources Management
+  - Civil Engineering -Construction Management
+  - Civil Engineering -Environmental Management
+  - Civil Engineering- Earthquake Engineering
+  - Civil Structural
+  - Climatology, Environmental Climatology
+  - Climatology, Synoptic Climatology
+  - Clinical Biochemistry
+  - Clinical psychology
+  - Coastal,Port and Offshore Structures Engineering
+  - Cognitive Psychology
+  - Cognitive Rehabilitation
+  - Commercial Transportation Law
+  - Communication (field and wave)
+  - Communication - System
+  - Communication-Network
+  - Communication-Security
+  - Comparative Religions and Mysticism
+  - Composition
+  - Computational linguistics
+  - Computer Engineering  Artificial Intelligence & Robotics
+  - Computer Engineering - Software
+  - Computer Engineering Artificial Intelligence and Robotics
+  - Computer Engineering-Computer Architecture
+  - Computer Science
+  - Computer Science- knowledge and decision sciences
+  - Control System
+  - Corporate Entrepreneurship
+  - Corrective Exercises and Sport Injuries
+  - Counseling/ Family Counseling
+  - Counseling/ School Counseling
+  - Criminal and Criminology Law
+  - Cultural Studies and Media
+  - Curriculum Planning
+  - Demography
+  - Desert Management and Control
+  - Dramatic Literature
+  - Ecohydrology
+  - Economic Development and Planning
+  - Economics
+  - Economics - theoretical economics
+  - Educational Administration
+  - Educational Evaluation
+  - Educational Psychology
+  - Educational Researches
+  - Egyptian Studies
+  - Electrical Engineering-Digital electronic systems
+  - Electronic business
+  - Energy Economics
+  - Energy Systems Engineering  EnergyTechnologies
+  - Energy Systems Engineering - Energy Systems
+  - Energy Systems Engineering-Energy and Environment
+  - Engineering Education
+  - Engineering in Natural Disasters
+  - English Language & Literature
+  - English Language Teaching
+  - English Language Teaching/ Teaching Engilish Language
+  - English Language and Literature
+  - English Translation Studies
+  - Entrepreneurship (New Business Creation)
+  - Entrepreneurship development
+  - Environment - Planning
+  - Environment- Management
+  - Environment-Education
+  - Environmental Design Engineering
+  - Environmental Economics
+  - Environmental Engineering- Air Pollution
+  - Environmental Engineering- Sea and Coastal Pollution
+  - Environmental Engineering- Solid Waste
+  - Environmental Engineering- Water Resources
+  - Environmental Engineering- Water and Wastewater
+  - Environmental Hazards
+  - Environmental Pollutions
+  - Environmental Science- Biodiversity Conservation and Management
+  - Environmental Science- Land Assessment and Spatial Planning
+  - Environmental Sciences
+  - Ethnomusicology
+  - Executive Management - Marketing and Export Management
+  - Executive Master of Business Administraion
+  - Exercise Physiology - Applied Exercise Physiology
+  - Exercise physiology
+  - Exercise physiology - Health and Physical activity
+  - Family Counseling
+  - Finance - Financial Engineering and Risk Management
+  - Finance- Financial Engineering and Risk Management
+  - Finance-Banking
+  - Fisheries Science and Engineering-Aquaculture
+  - Fisheries Science and Engineering-Aquatic Ecology
+  - Fisheries Science and Engineering-Aquatic Products Processing
+  - Food Health and Quality Control
+  - Food Hygiene and Quality Control
+  - Food Science and Engineering - Food Biotechnology
+  - Food Science and Engineering - Food Engineering
+  - Food Science and Technology
+  - Forest Socio-Economic Sciences
+  - Forest biological sciences
+  - Forest engineering and utilization
+  - Forest management
+  - French Language & Literature
+  - French Language Teaching
+  - French Language and Literature
+  - French Studies
+  - French Translation Studies
+  - General Linguistics
+  - General Psychology
+  - Genetics
+  - Geodesy Engineering
+  - Geography and Rural Planning, Management of Rural Sustainable Development
+  - Geography and Rural Planning, Rural Economic Development
+  - Geography and Tourism planning
+  - Geography and Urban Planning, Housing Planning and Urban Renovation
+  - Geography and Urban Planning, Urban-Spatial Planning
+  - Geography and Urban planning - Spatial planning
+  - Geography and Urban planning- Urban-spatial planning
+  - Geomorphology, Geomorphology and Environmental Planning
+  - Geomorphology, Theoretical Geomorphology
+  - Geophysics- Gravimetry
+  - Geophysics-Geoelectrics
+  - Geophysics-Geomagnetism
+  - Geophysics-Seismology
+  - Geoscience Hydrogeology
+  - Geoscience Tectonics
+  - Geoscience, Economic geology
+  - Geoscience, Engineering Geology
+  - Geoscience, Petrology
+  - Geoscience, Sedimentology and Sedimentary petrology
+  - Geoscience, Stratigraphy and Paleontology
+  - Geotechnical Engineering
+  - German Language and Literature
+  - German Studies
+  - German Translation Studies
+  - Graphic Design
+  - Hadith Sciences with a specialization in Nahj al_balagha
+  - Health, Safety and Environment
+  - History and Civilization of The Islamic nation
+  - History and Philosophy of Education
+  - History and Philosophy of Education(Islamic Education)
+  - History of Ancient Iran
+  - History of Islam
+  - History of Islamic Art
+  - History of Islamic Iran
+  - Horticultural Science-Medicinal Plants
+  - Horticultural Science-Ornamental plants
+  - Horticultural Science-Vegetables
+  - Horticultural Science-breeding and Biotechnology of horticultural plants
+  - Horticultural science- Greenhouse production
+  - Horticulture-Fruit Production
+  - Horticulture-Greenhouse Production
+  - Horticulture-Medicinal Plant Production
+  - Horticulture-Ornamental Production
+  - Horticulture-Vegetable Production
+  - Human Resource Management - Strategic HRM
+  - Human Resources Management - Strategy  Human Resources Management
+  - Human Rights
+  - Hydraulics and Hydraulic Structures
+  - Hydrography Engineering
+  - ISKS-Information Management
+  - ISKS-Public Libraries Studies
+  - Illustration
+  - Indian Studies
+  - Industrial Design
+  - Industrial Engineering  Systems Optimization
+  - Industrial Engineering - System Optimization
+  - Industrial Engineering - Systems Optimization
+  - Industrial Engineering-Logistics and Supply Chain
+  - Industrial Engineering-Macro Systems
+  - Industrial Engineering-Project Management
+  - Industrial Management - Operational Research
+  - Industrial Management - Production
+  - Industrial Management - Production and operations
+  - Industrial Management -Technology innovation
+  - Industrial Management -Technology transition
+  - Industrial Management -project management
+  - Industrial Management- Production and Operation
+  - Industrial Management- Quality Management and Productivity
+  - Industrial Management-Supply Chain Management
+  - Industrial and Environmental Biotechnology
+  - Information Technology - Business Intelligence
+  - Information Technology Engineering  Multimedia Systems
+  - Information Technology Engineering  Networked Systems
+  - Information Technology Engineering -Computer and Communication Networks
+  - Infornation Technohogy Management- E-Business
+  - Inorganic chemistry
+  - Integrated Circuit Engineering
+  - Intellectual Property Rights
+  - Interior Architecture
+  - International Law
+  - International Relations
+  - International Trade and Economic Law
+  - International Trade law
+  - International entrepreneurship
+  - Iranian Architectural Studies
+  - Iranian Painting
+  - Iranian Studies
+  - Iraqi Studies
+  - Islamic Jrisprudence and Economic law
+  - Islamic Philosophy and Theology
+  - Japanese Studies
+  - Japanese language Teaching
+  - Juvenile Justice
+  - Land use planning
+  - Landscape Architecture
+  - Landscape Engineering
+  - Latin-American Studies
+  - Llm in International Trade and Economic Law
+  - Local Development Rural
+  - Local Development Urban
+  - MBA - Financial Management
+  - MBA - Marketing
+  - MBA - Strategy
+  - MBA - Technology
+  - MBA- marketing
+  - MBA-Operations and supply
+  - MBA-Strategy
+  - MBA-Technology
+  - Energy Conversion
+  - Manufacturing and Production
+  - Marine biology -Marine Animal s
+  - Master of Business Administration - Operations and Supply Chain
+  - Master of Business Administration-Organizational Development and Human Resource Management
+  - Materials Engineering - Characterization and Selection of Engineering Materials
+  - Materials Engineering - Welding
+  - Materials Engineering- Extractive Metallurgy
+  - Materials Engineering- Metal Forming
+  - Mathematical Statistics
+  - Mathematics in Islamic era
+  - Mechanical Engineering of Biosystems - Design and Fabrication
+  - Mechanical Engineering of Biosystems-Postharvest Technology
+  - Mechanical Engineering of Biosystems-Renewable Energies
+  - Mechanics of Bio systems Engineering - Design and Fabrication
+  - Mechanics of Bio systems Engineering-Post Harvesting Technology
+  - Mechanics of Bio systems Engineering-Renewable Energy
+  - Mechatronics Engineering
+  - Media Management
+  - Medicine and pharmaceutics in Islamic era
+  - Meteorology
+  - Micro and Nano Electro Mechanical Systems Engineering
+  - Micro and Nano-electronic devices
+  - Microbial biotechnology
+  - Microbiology - Environmental microbiology
+  - Microbiology- Biology Pathogenicrol microorganisems
+  - Middle East Studies
+  - Mine and Environment
+  - Mineral Exploitation
+  - Mineral Exploration
+  - Mining Engineering Mineral Processing
+  - Mining Engineering Rock Mechanics
+  - Motion (Animation)
+  - Motor Behavior - Motor Development
+  - Motor Behavior Motor Learning and Control
+  - Mycology
+  - Nanobiomimetics
+  - Nanobiotechnology
+  - Nanochemistry
+  - Network Science and Technology
+  - New Business Entrepreneurship
+  - North American Studies
+  - Oil and Gas Law
+  - Organic chemistry
+  - Painting
+  - Palestinian Studies
+  - Parasitology
+  - Performance of Classical Music
+  - Performance of Persian Music
+  - Persian Gulf Studies
+  - Persian Language and Literature
+  - Petroleum Engineering  Reservoirs Engineering
+  - Petroleum Engineering (Exploration)
+  - Petroleum Geology
+  - Philosophy
+  - Philosophy of Religion
+  - Philosophy of Social Science
+  - Photogrammetry Engineering
+  - Photography
+  - Photonics Engineering- Nano Photonics
+  - Physical Education and Sport Sciences - Sport Management
+  - Physical Education and Sports Sciences - Exercise Physiology
+  - Physical chemistry
+  - Physical oceanography
+  - Physics and technology in Islamic era
+  - Physics- Elementary Particles and Field theory
+  - Physics-Condensed Matter Physics
+  - Physics-Gravitation and Cosmology
+  - Physics-Nuclear physics
+  - Physics-Optics and Laser
+  - Physics-Plasma Physics
+  - Plant Biology Physiology
+  - Plant Biology Systematics and Ecology
+  - Plant Genetics and Breeding
+  - Plant Pathology
+  - Political Geography, Political Management of Space
+  - Political Science
+  - Polymer Engineering (Polymer Processing)
+  - Polymer chemistry
+  - Power Electronics and ELlectrical Machines
+  - Power Systems
+  - Preventive Veterinary Medicine
+  - Private Law
+  - Project and Construction Management
+  - Psychology and Education of Exceptional Children
+  - Public Administration - Organization Development
+  - Public Administration - Organizational Behavior
+  - Public Administration - Public Policy Making
+  - Public Administration -Human resource development
+  - Public Administration- Budget and Public Finance
+  - Public Policy
+  - Public administration- human resource development
+  - Public law
+  - Puppet Theatre
+  - Quran and Hadith Studies
+  - Quranic Sciences& Hadiih
+  - Regional Planning
+  - Regional Studies - Central Asia and the Caucasus Studies
+  - Regional Studies - Europe Studies
+  - Regional Studies - Middle East and North Africa studies
+  - Regional Studies- North America Studies
+  - Regional Studies- South East Asia Studies
+  - Rehabilitation in Rangeland
+  - Religions and Mysticism
+  - Remote Sensing Engineering
+  - Remote Sensing and GIS Soil and Water Studies
+  - Remote Sensing and Geographic Information System, GIS
+  - Remote Sensing and Geographic Information System, RS
+  - Renewable Energies Engineering
+  - Resis tance - Literature
+  - Restoration and Revitalization of Historic Fabric and Monuments - Conservation and Restoration of Urban Heritage
+  - Restoration and Revitalization of Historic fabric and monuments - Restoration of Architectural Heritage
+  - Road and Transportation Engineering
+  - Rural Development
+  - Russian Language Teaching
+  - Russian Language and Literature
+  - Russian Studies
+  - School Counseling
+  - Shafei Fegh
+  - Shia Studies - Kalam
+  - Shia Studies- History
+  - Social Commumications
+  - Social Knowledge of Muslims
+  - Social Research
+  - Social Sciences - Research
+  - Social Welfare Planning
+  - Sociology
+  - Soil Fertility and Biotechnology Management: Soil Biology and Biotechnology
+  - Soil Fertility and Biotechnology Management: Soil Chemistry, Fertility and Plant Nutrition
+  - Soil Resources Management: Soil Physics and Conservation
+  - Soil Resources Management: Soil Resources and Land Evaluation
+  - Southern African Studies
+  - Spatial Planning
+  - Sport Management - Sport Event Management
+  - Sport Management - Sport Marketing
+  - Sport Management - Sports Facilities Management
+  - Sport Management - management of sport facilities and complexes
+  - Sports Biomechanics
+  - Sports Injuries and Corrective Exercises - Corrective Exercises
+  - Sports Injuries and Corrective Exercises - Sports Injuries
+  - Sports Injuries and Corrective Exercises-Adapted Physical Education
+  - Sports Psychology
+  - Statistics-Mathematical Statistics
+  - Sustainable Agricultural Extension and Education - Agricultural Innovation and Entrepreneurship
+  - Sustainable Agricultural Extension and Education - Sustainable Agricultural Education and Environment
+  - Teaching Persian to non-Persian Speakers
+  - Technological entrepreneurship
+  - The Esentials of Islamic Law
+  - Theatre Directing
+  - Thermal-Fluid Sciences
+  - Tourism Management-Tourism Marketing
+  - Tourism Planning
+  - Tourism entrepreneurship
+  - Toxicology
+  - Translation of Arabic Language
+  - Urban Affairs Management
+  - Urban Design
+  - Urban Designing
+  - Urban Management
+  - Urban Planning
+  - Urdu Language and Literature
+  - Water Resources Engineering and Management
+  - Water Science and Engineering-Agrometeorology
+  - Water Science and Engineering-Irrigation and Drainage
+  - Water Science and Engineering-Water Resources
+  - Water Science and Engineering-Water Structures
+  - Water science and Engineering- Hydraulic Structures
+  - Water science and Engineering- Irrigation and Drainage
+  - Water science and Engineering- Water Resources
+  - Watershed Science and Engineering- Urban Watershed Management
+  - Watershed Science and Engineering- Water and Soil Protection
+  - Women Studies
+  - Wood Industry and Cellulosic Products Engineering-Cellulosic Industries
+  - Wood Industry and Cellulosic Products Engineering-Lignocellulosic Composites
+  - Wood Industry and Cellulosic Products Engineering-Wood Anatomy and Biology
+  - Wood Industry and Cellulosic Products Engineering-Wood Preservation and Modification
+  - Wood Industry and Cellulosic Products Engineering-Wood and cellulosic products Management and Marketing
+  - Youth Studies
+  - business Administration- International business
+  - chemical Engineering - Process Design
+  - criminal law and criminology
+  - criminal law and criminology/ Criminal Science and Criminology Law
+  - international Business law
+  - microbiology-environmental microbiology
+
+### Bachelor  of Sciences Programs:
+  - Accounting
+  - Acting
+  - Agricultural Economics
+  - Agricultural Engineering - Soil Science
+  - Animal Biology
+  - Animal Sciences
+  - Anthropology
+  - Applied Chemistry
+  - Arabic Language and Literature
+  - Arabic Languange and Literature
+  - Archeology
+  - Architecture
+  - Biotechnology
+  - Business Administration
+  - Cell and Molecular Biology
+  - Chemical Engineering
+  - Chinese Language
+  - Civil Engineering
+  - Comparative Religions and Mysticism
+  - Computer Science
+  - Counseling
+  - Dramatic Literature
+  - Economics
+  - Educational Sciences
+  - Electrical Engineering
+  - Engineering Physics
+  - Engineering Science
+  - English Language and Literature
+  - Environmental Science
+  - Financial Management
+  - Fisheries Science and Engineering
+  - Food Machinery Engineering
+  - Food Science and Engineering
+  - Forest Science and Engineering
+  - French Language and Literature
+  - Furniture Industry Engineering
+  - Geography
+  - Geology
+  - German Translation Studies
+  - Graphic Design
+  - History
+  - History and Civilization of The Islamic nation
+  - Horticultural Science
+  - Industrial Design
+  - Industrial Engineering
+  - Industrial Management
+  - Isiamic Philosophy and Theology
+  - Italian Language
+  - Japanese language and Literature
+  - Landscape Engineering
+  - Materials and Metallurgical Engineering
+  - Mathematics and Applications
+  - Mechanical Engineering
+  - Mechanical Engineering of Biosystems
+  - Mechanics of Biosystem Engineering
+  - Microbiology
+  - Mining Engineering
+  - Nature Engineering
+  - Painting
+  - Performance of Classical Music
+  - Performance of Persian Music
+  - Petroleum Engineering
+  - Philosophy
+  - Photography
+  - Physics
+  - Plant Biology
+  - Plant Production Engineering and Genetics
+  - Plant Production and Genetics
+  - Plant Protection
+  - Political Science
+  - Polymer Engineering
+  - Psychology
+  - Public Administration
+  - Puppet Theatre
+  - Pure Chemistry
+  - Quran and Hadith Studies
+  - Quranic Sciences& Hadiih
+  - Russian Language
+  - Sculpture
+  - Shafei Fegh
+  - Social Commumications
+  - Social Planning and Cooperatives
+  - Sociology
+  - Spanish Language and Literature
+  - Sport Sciences
+  - Stage Design
+  - Statistics
+  - Surveying Engineering
+  - Sustainable Agricultural Extension and Education
+  - The Esentials of Islamic Law
+  - Translation of Arabic Language
+  - Urban Planning and Design
+  - Water Science and Engineering
+  - computer engineering
+  - law
+
+### Master of Arts Programs:
+  - Aquatic Animal Health and Diseases
+  - Avian Health and Diseases
+  - Large Animal Internal Medicine
+  - Obstetrics and Theriogenology
+  - Small Animal Internal Medicine
+  - Veterinary Clinical Pathology
+  - Veterinary Pathology
+  - Veterinary Radiology
+  - Veterinary Surgery
+
+## PhD Programs at the University of Tehran-Kish International Campus (UT-KIC):  
+Economic Sciences- Public Sector Economics
+Exercise physiology
+Corrective Exercise and Sport Injuries
+Sports Management
+Public International Law
+International Relations
+Business Management - Marketing Management
+Business Management- Commercial Policy Management
+Governmental Management- Public Policy Decision Making
+Media Management
+Entrepreneurship
+Accounting
+Cellular and molecular biology
+Bioinformatics
+Mechanical Engineering - Manufacturing and Production
+Environmental Engineering – Water and wastewater
+Petroleum Engineering
+Architecture
+TEFL
+Civil Engineering - Water Resources Engineering and Management
+Psychology
+Health psychology
+Psychology and Education of Exceptional Children
+Industrial Engineering
+Aerospace Engineering- Aerodynamics
+computer science

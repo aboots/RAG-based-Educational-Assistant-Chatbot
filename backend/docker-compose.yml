@@ -1,0 +1,30 @@
+version: '3.4'
+services:
+  chatbot:
+    container_name: chatbot
+    image: chatbot
+    restart: always
+    build:
+      context: .
+      network: host
+
+    networks:
+      - persiastudy
+    ports:
+      - 3012:3012
+
+    
+    env_file:
+      - ./.env
+    environment:
+      - TZ=Europe/Berlin
+      - NODE_ENV=production
+      - BUILD_MODE=production
+      - HOST=0.0.0.0
+
+    command: npm start
+
+networks:
+  persiastudy:
+    external: true
+

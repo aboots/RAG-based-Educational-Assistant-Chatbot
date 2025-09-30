@@ -1,0 +1,6 @@
+VITE_API_URL=http://localhost:5100
+VITE_APP_LANGUAGE=en
+VITE_APP_DIRECTION=ltr
+# VITE_DIRECTION=receive  # or 'receive' for receiving students
+VITE_DIRECTION=send  # or 'receive' for receiving students
+VITE_USER_ID=XXX

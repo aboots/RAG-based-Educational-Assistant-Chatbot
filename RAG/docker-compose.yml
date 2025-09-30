@@ -1,0 +1,28 @@
+version: '3.4'
+services:
+  chatbotrag:
+    container_name: chatbotrag
+    image: chatbotrag
+    restart: always
+    build:
+      context: .
+      network: host
+
+    networks:
+      - persiastudy
+    ports:
+      - 3010:3010
+    env_file:
+      - ./.env
+    environment:
+      - TZ=Europe/Berlin
+      - NODE_ENV=production
+      - BUILD_MODE=production
+      - HOST=0.0.0.0
+
+    command: python rag_api.py
+
+networks:
+  persiastudy:
+    external: true
+

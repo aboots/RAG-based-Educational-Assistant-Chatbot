@@ -1,0 +1,217 @@
+## Amirkabir University of Technology (AUT) Programs - Bachelor
+	- Biomedical Engineering
+		- Biomedical Engineering
+	- Civil and Environmental Engineering
+		- Civil Engineering-CivilPolymer Engineering
+	- Computer Engineering:
+		- Computer Engineering
+	- Electrical Engineering
+		- Electrical Engineering
+	- Industrial Engineering and Management Systems
+		-Industrial Engineering
+	- International Campus
+		- Mechanical Engineering
+	- Marine Engineering
+		- Maritime Engineering
+	- Materials and Metallurgical Engineering
+		- Materials and Metallurgical Engineering
+	- Mathematics and Computer Science
+		- Mathematics and Applications
+	- Mining Engineering
+		- Mining Engineering
+	- Petroleum Engineering
+		- Petroleum Engineering
+	- Physics and Energy Engineering
+		- Physics
+		- Energy Engineering
+	- Polymer and Color Engineering
+		- Polymer Engineering
+	- Textile Engineering
+		- Textile Engineering
+## Amirkabir University of Technology (AUT) Programs - Master
+### Bandarabbas Campus
+    Marine Production Engineering
+### Biomedical Engineering
+Biomedical Engineering
+Biomedical Engineering-Bioelectrics
+Biomedical Engineering-Biomaterials
+Biomedical Engineering-Biomechanics
+Biomedical Engineering-Medical Information Engineering	
+Biomedical Engineering-Tissue Engineering
+### Chemical Engineering
+Chemical Engineering-Biotechnology
+Chemical Engineering-Process design
+Chemical Engineering-Separation Processes
+Chemical Engineering Environment
+Chemical Engineering-Transport Phenomena
+Chemical Engineering-Thermokinetics and Catalysts
+### Chemistry
+Chemistry-Organic Chemistry
+Chemistry-Analytical Chemistry
+Chemistry-Physical Chemistry
+Chemistry-Applied Chemistry
+Chemistry-Inorganic Chemistry
+### Civil and Environmental Engineering
+Civil Engineering-Transportation Planning
+Civil Engineering-Transportation Engineering
+Civil Engineering-Earthquake
+Civil Engineering-Geotechnics
+Civil Engineering-Structural
+Civil Engineering
+Civil Engineering-Water and Hydraulic Structures
+Civil Engineering-Construction Engineering and Management
+Engineering Civil Engineering-Environment	
+Health, Safety and Environment Engineering (HSE)	
+### Computer Engineering
+Computer Engineering
+Computer Engineering -Secure Computing
+Computer Engineering-Computer Networks
+Computer Engineering-Computer Systems Architecture	
+Computer Engineering-Software
+Computer Engineering-Artificial Intelligence
+Computer Engineering–Artificial Intelligence and Robotic	
+### Electrical Engineering
+Electrical Engineering
+Electrical Engineering-Nano and Microelectronic Devices
+Electrical Engineering-Power Electronics and Electrical Machines
+Electrical Engineering-Digital Electronic Systems
+Electrical Engineering-Power Systems
+Electrical Engineering – Power
+Electrical Engineering – Communications Systems
+Electrical Engineering, Communications, Fields and Waves
+Electrical Engineering-Electronic Integrated Circuits
+### Industrial Engineering and Management Systems
+Industrial Engineering-Logistics and Supply Chain
+Industrial Engineering-Systems Optimization
+Industrial Engineering Systems-Health Systems
+Industrial Engineering-Project Management
+Industrial Engineering-Industrial Engineering
+Industrial Engineering-Financial Engineering
+### Kish Campus
+Business Administration-Marketing
+Business Administration-Marketing-e.Learning
+Information Technology Engineering-Electronic Commerce
+Civil Engineering-Construction Engineering and Management
+Health Safety and Environment (HSE)-e.Learning	
+Business Administration-Financ- e.Learning
+### Mahshahr Campus
+Polymer Engineering-Production
+Chemical Engineering
+Chemical Engineering-Petrochemical Industries
+Management, Science and Technology
+Philosophy of Science
+Master of Business Administration-Marketing
+MBA in Technology Management
+Master of Business Administration(MBA)	
+Master of Business Administration-Finance
+### Materials and Metallurgical Engineering
+Materials Engineering-Extraction of Metals
+Materials Engineering-Welding	
+Materials Engineering-Corrosion and Material Protection
+Materials Engineering-Identification and Selection of Engineering Material
+### Mathematics and Computer Science
+Mathematical Statistics
+Bioinformatics
+Mathematics
+Mathematics – Specialization in Mathematical Finance
+Applied Mathematics
+Applied Mathematics-Numerical Analysis
+Applied Mathematics-Financial Mathematics
+Applied Mathematics-Coding and Cryptography	
+Mathematics and applications – Algebra
+Mathematics and applications – Geometry (Topology )
+Computer Science
+Computer Science-Computational Theory and Algorithm
+Computer Science-data Mining
+Computer Science-Soft Computing and Artificial Intelligence
+### Mechanical Engineering
+Mechatronics Engineering
+Mechanical Engineering- Energy Conversion	
+Mechanical Engineering- Manufacturing and Production
+Mechanical Engineering- Applied Mechanics
+### Mining Engineering
+Mining Engineering-Tunnel and Underground Spaces
+Mining Engineering-Mineral Processing
+Mining Engineering- Rock Mechanics
+### Petroleum Engineering
+Petroleum Engineering-Oil Exploration
+Petroleum Engineering-Production
+Petroleum Engineering-Oil Equipment
+Petroleum Engineering-Drilling
+### Physics and Energy Engineering
+Physics
+Nuclear Engineering-Radiation Applications
+Nuclear Engineering-Nuclear Fusion
+Nuclear Engineering -Reactor Engineering
+Nuclear Engineering-Medical Radiation Engineering
+Energy Systems Engineering-Energy Systems
+Photonic Engineering
+Physics-Optics and Laser
+Fundamental particle physics and Field Theory
+### Polymer and Color Engineering
+Polymer Engineering-Nanotechnology
+Polymer Engineering-Protective Coatings
+Polymer Engineering-Polymerization
+Polymer Engineering-Color	
+### Textile Engineering
+Textile Engineering-Fibers
+Textile Engineering-Clothing
+Textile Engineering-Nanofiber Structures
+Textile Engineering-Textile Chemistry and Dyes
+Textile Engineering-Technology
+Textile Engineering-Production Management
+## Amirkabir University of Technology (AUT) Programs- PhD
+Biomedical Engineering
+Biomedical Engineering-Biomechanics
+Chemical Engineering
+Chemistry-Applied Chemistry
+Civil Engineering-Transportation Planning
+Civil Engineering-Transportation Engineering
+Civil Engineering-Earthquake
+Civil Engineering-Geotechnics
+Civil Engineering-Structural
+Civil Engineering-Environment	
+Civil Engineering-Construction Engineering and Management
+Civil Engineering-Water and Hydraulic Structures	
+Engineering Civil Engineering-Environment
+Information Technology Engineering
+Computer Engineering-Software
+Computer Engineering-Artificial Intelligence
+Computer Engineering – Network and Computing
+Electrical Engineering
+Electrical Engineering – Electronics
+Electrical Engineering – Power
+Electrical Engineering – Control
+Electrical Engineering – Communications Systems
+Electrical Engineering, Communications, Fields and Waves
+Industrial Engineering-Logistics and Supply Chain
+Industrial Engineering-Systems Optimization
+Industrial Engineering Systems-Health Systems	
+Polymer Engineering – Polymer Industries
+Chemical Engineering-Petrochemical Industries	
+Maritime Engineering
+Materials and Metallurgical Engineering	
+Statistics
+Applied Mathematics
+Pure Mathematics-Mathematical Analysis
+Pure Mathematics-Algebra
+Pure Mathematics-Geometry
+Computer Science-Soft Computing and Artificial Intelligence
+Mechanical Engineering- Energy Conversion
+Mechanical Engineering- Manufacturing and Production	
+Mechanical Engineering- Applied Mechanics
+Mining Engineering- Rock Mechanics
+Petroleum Engineering-Oil Exploration
+Petroleum Engineering-Hydrocarbon Reservoirs
+Physics
+Nuclear Engineering-Medical Radiation
+Nuclear Engineering-Radiation Applications
+Nuclear Engineering-Nuclear Fusion
+Nuclear Engineering -Reactor Engineering	
+Physics-Optics and Laser
+Physics – Gravitation and Cosmology
+Polymer Engineering-Polymer Industries
+Textile Engineering-Textile Technology Engineering
+Textile Engineering-Textile Chemistry and Fiber Science
+
+

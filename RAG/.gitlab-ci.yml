@@ -1,0 +1,18 @@
+variables:
+  DC_SERVICE: chatbotrag
+  DANGLE_IMAGE: '$( docker images -qf "dangling=true" )'
+  GIT_STRATEGY: clone
+
+stages:
+  - deploy
+
+deploy:
+  stage: deploy
+  script:
+    - cp /project/chatbotrag/.env ./.env
+    - docker-compose up -d --build --force-recreate $DC_SERVICE
+    - docker image prune -a -f
+  only:
+    - master
+
+

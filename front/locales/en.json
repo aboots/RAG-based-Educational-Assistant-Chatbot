@@ -1,0 +1,12 @@
+{
+    "greeting": "Hello! How can I assist you?",
+    "send": "Send",
+    "sending": "Sending...",
+    "delete": "Delete",
+    "deleteError": "Error deleting chat history. Please try again.",
+    "loadError": "Error loading chat history. Please reload the page.",
+    "noResponse": "Sorry, no response received. Please try again.",
+    "error": "Sorry, an error occurred. Please try again.",
+    "placeholder": "Type your message...",
+    "title": "Smart Educational Assistant"
+  }
